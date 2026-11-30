@@ -1,2 +1,73 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="card" face="1J" height="3.5in" preserveAspectRatio="none" viewBox="-120 -168 240 336" width="2.5in"><defs><symbol id="J14" preserveAspectRatio="none" viewBox="0 0 1300 2000"><path stroke="#44F" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" fill="none" d="M317.05664,1294.416 100,1620l220,-60 40,240 140,-200 160,200 40,-200 180,180 60,-220 260,60 -236.67969,-304.3027M1241.1987,534.58948a75,75 0 0 1 -75,75 75,75 0 0 1 -75,-75 75,75 0 0 1 75,-75 75,75 0 0 1 75,75zM980.11493,234.09686a75,75 0 0 1 -75,75 75,75 0 0 1 -75,-75 75,75 0 0 1 75,-75 75,75 0 0 1 75,75zM190.29556,431.1412a75,75 0 0 1 -75,75 75,75 0 0 1 -74.999997,-75 75,75 0 0 1 74.999997,-75 75,75 0 0 1 75,75zM924.3457,650.27148c42.40088,-50.45397 91.5936,-93.35356 167.5059,-106.53906 -0.4037,-3.03138 -0.6215,-6.0846 -0.6524,-9.14258 0.03,-15.96068 5.1503,-31.4957 14.6172,-44.3457C1026.3517,437.47479 931.12146,446.83238 840,440 761.98041,388.07638 804.10248,338.17898 853.51758,288.4043 842.40414,277.84182 834.79487,264.12701 831.71484,249.10742 687.94378,262.65874 542.4812,256.33752 420,520 369.08062,331.38331 278.61481,370.61289 187.77148,412.01367c1.66108,6.24042 2.50924,12.66925 2.52344,19.12695 -0.0209,17.1896 -5.94587,33.85038 -16.7832,47.19336 66.82714,55.25532 117.5686,127.8306 155.76953,213.91016M384.88867,1140c51.89013,98.343 153.91815,159.9189 265.11133,160 111.19809,-0.076 213.23257,-61.6527 265.125,-160M1095,1000A445,445 0 0 1 650,1445 445,445 0 0 1 205,1000 445,445 0 0 1 650,555 445,445 0 0 1 1095,1000Z"></path></symbol><symbol id="J13" preserveAspectRatio="none" viewBox="0 0 1300 2000"><path fill="#44F" d="M879.65521,937.6026a40,40 0 0 1 -40,40 40,40 0 0 1 -40,-40 40,40 0 0 1 40,-40 40,40 0 0 1 40,40zm-379.31039,0a40,40 0 0 1 -40,40 40,40 0 0 1 -40,-40 40,40 0 0 1 40,-40 40,40 0 0 1 40,40z"></path></symbol><symbol id="J12" preserveAspectRatio="none" viewBox="0 0 1300 2000"><path fill="red" d="M317.05664,1294.416 100,1620l220,-60 40,240 140,-200 160,200 40,-200 180,180 60,-220 260,60 -236.67969,-304.3027A445,445 0 0 1 650,1445 445,445 0 0 1 317.05664,1294.416ZM831.71484,249.10742C687.94378,262.65874 542.4812,256.33752 420,520 369.08062,331.38331 278.61481,370.61289 187.77148,412.01367a75,75 0 0 1 2.52344,19.12695 75,75 0 0 1 -16.78515,47.19532c66.827,55.25537 117.57478,127.8247 155.77539,213.90429A445,445 0 0 1 650,555 445,445 0 0 1 924.33984,650.26562c42.39917,-50.4556 91.60026,-93.34711 167.51176,-106.5332a75,75 0 0 1 -0.6524,-9.14258 75,75 0 0 1 14.6172,-44.3457C1026.3517,437.47479 931.12146,446.83238 840,440 761.98041,388.07638 804.10248,338.17898 853.51758,288.4043a75,75 0 0 1 -21.80274,-39.29688z"></path></symbol><symbol id="J11" preserveAspectRatio="none" viewBox="0 0 1300 2000"><path fill="#FC4" d="M1095,1000A445,445 0 0 1 650,1445 445,445 0 0 1 205,1000 445,445 0 0 1 650,555 445,445 0 0 1 1095,1000Z"></path></symbol></defs><rect width="239" height="335" x="-119.5" y="-167.5" rx="12" ry="12" fill="white" stroke="black"></rect><use width="202.8" height="312" x="-101.4" y="-156" xlink:href="#J11"></use><use width="202.8" height="312" x="-101.4" y="-156" xlink:href="#J12"></use><use width="202.8" height="312" x="-101.4" y="-156" xlink:href="#J13"></use><use width="202.8" height="312" x="-101.4" y="-156" xlink:href="#J14"></use></svg>
+<svg xmlns="http://www.w3.org/2000/svg" class="card" face="1J" height="3.5in" width="2.5in" preserveAspectRatio="none" viewBox="-120 -168 240 336">
+  <defs>
+    <g id="index" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" fill="#D11" text-anchor="middle">
+      <text x="-100" y="-136">J</text>
+      <text x="-100" y="-116">O</text>
+      <text x="-100" y="-96">K</text>
+      <text x="-100" y="-76">E</text>
+      <text x="-100" y="-56">R</text>
+    </g>
+  </defs>
+
+  <!-- kaart -->
+  <rect width="239" height="335" x="-119.5" y="-167.5" rx="12" ry="12" fill="white" stroke="black"/>
+
+  <!-- JOKER in de hoeken -->
+  <use href="#index"/>
+  <use href="#index" transform="rotate(180)"/>
+
+  <!-- jonglerende nar -->
+  <g transform="translate(0,10) scale(1.1)" stroke="#222" stroke-width="1.5" stroke-linejoin="round">
+    <!-- ballen -->
+    <circle cx="-62" cy="-44" r="7" fill="#D11"/>
+    <circle cx="64" cy="-58" r="7" fill="#2A6FDB"/>
+    <circle cx="-70" cy="-80" r="7" fill="#F5B800"/>
+
+    <!-- benen -->
+    <rect x="-22" y="28" width="16" height="70" fill="#2E9E4F"/>
+    <rect x="6" y="28" width="16" height="70" fill="#7B3FA0"/>
+
+    <!-- schoenen -->
+    <path d="M-24,96 L-5,96 L-7,108 Q-30,113 -42,100 Z" fill="#D11"/>
+    <path d="M24,96 L5,96 L7,108 Q30,113 42,100 Z" fill="#D11"/>
+    <circle cx="-42" cy="100" r="3.5" fill="#F5B800"/>
+    <circle cx="42" cy="100" r="3.5" fill="#F5B800"/>
+
+    <!-- armen -->
+    <path d="M-22,-32 Q-52,-30 -54,-14" fill="none" stroke="#2E9E4F" stroke-width="12" stroke-linecap="round"/>
+    <path d="M22,-32 Q52,-30 54,-14" fill="none" stroke="#7B3FA0" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="-54" cy="-10" r="6.5" fill="#FFE0C8"/>
+    <circle cx="54" cy="-10" r="6.5" fill="#FFE0C8"/>
+
+    <!-- tuniek -->
+    <path d="M-26,-38 L0,-38 L0,30 L-32,30 Z" fill="#7B3FA0"/>
+    <path d="M0,-38 L26,-38 L32,30 L0,30 Z" fill="#2E9E4F"/>
+    <path d="M0,-28 L6,-18 L0,-8 L-6,-18 Z M0,-4 L6,6 L0,16 L-6,6 Z" fill="#F5B800"/>
+    <path d="M-32,28 L-24,44 L-16,28 L-8,44 L0,28 L8,44 L16,28 L24,44 L32,28 Z" fill="#F5B800"/>
+    <circle cx="-24" cy="44" r="3" fill="#D11"/>
+    <circle cx="-8" cy="44" r="3" fill="#D11"/>
+    <circle cx="8" cy="44" r="3" fill="#D11"/>
+    <circle cx="24" cy="44" r="3" fill="#D11"/>
+
+    <!-- kraag -->
+    <path d="M-30,-42 L-22,-30 L-14,-42 L-7,-30 L0,-42 L7,-30 L14,-42 L22,-30 L30,-42 Z" fill="white"/>
+
+    <!-- hoofd -->
+    <circle cx="0" cy="-58" r="18" fill="#FFE0C8"/>
+    <circle cx="-6" cy="-61" r="2" fill="#222" stroke="none"/>
+    <circle cx="6" cy="-61" r="2" fill="#222" stroke="none"/>
+    <circle cx="-10" cy="-53" r="3.5" fill="#F7A1A1" stroke="none"/>
+    <circle cx="10" cy="-53" r="3.5" fill="#F7A1A1" stroke="none"/>
+    <path d="M-7,-51 Q0,-43 7,-51" fill="none" stroke="#B00" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- narrenkap -->
+    <path d="M-20,-74 L-50,-98 L-6,-80 Z" fill="#7B3FA0"/>
+    <path d="M6,-80 L50,-98 L20,-74 Z" fill="#7B3FA0"/>
+    <path d="M-10,-78 L0,-122 L10,-78 Z" fill="#2E9E4F"/>
+    <rect x="-21" y="-80" width="42" height="8" rx="2" fill="#F5B800"/>
+    <circle cx="-50" cy="-98" r="5" fill="#F5B800"/>
+    <circle cx="50" cy="-98" r="5" fill="#F5B800"/>
+    <circle cx="0" cy="-122" r="5" fill="#F5B800"/>
+  </g>
+</svg>
