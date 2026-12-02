@@ -1,7 +1,21 @@
 <?php
 require_once __DIR__ . '/Spelleider.php';
+session_start();
 
-$Game = new Spelleider(2);
+if (isset($_GET['reset'])) {
+    unset($_SESSION['Game']);
+}
+
+$aantalSpelers = 2;
+if (isset($_SESSION['Game'])) {
+    $Game = $_SESSION['Game'];
+} else {
+    $Game = new Spelleider($aantalSpelers);
+}
+
+if (isset($_GET['Kaart'])) {
+    $Game->Klik($_GET['Kaart']);
+}
 
 $D = count($Game->Deck->kaarten);
 if ($D > 21) { $D = 21; }
@@ -43,6 +57,12 @@ $PK2 = $Game->Spelers[1]->getAantalKaarten();
 <body>
     <h1>Pesten</h1>
     <p>Beginnende speler: <?php echo $Game->getBeurt() + 1; ?></p>
-    <?php $Game->Show(); ?>
+    <form method="get" action="startspel.php">
+        <button type="submit" name="reset" value="1">Reset spel</button>
+    </form>
+    <?php
+    $Game->Show();
+    $_SESSION['Game'] = $Game;
+    ?>
 </body>
 </html>

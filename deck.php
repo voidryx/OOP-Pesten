@@ -19,7 +19,7 @@ class Deck {
         }
     }
     public function ShowDeck() {
-        echo "<deck>";
+        echo '<deck onclick="window.location.href=`startspel.php?Kaart=pakken`;">';
         foreach ($this->kaarten as $kaart) {
             echo "<kaart>";
             $kaart->ShowKaart();

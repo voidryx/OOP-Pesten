@@ -56,9 +56,53 @@ class Spelleider {
         $this->Deck->ShowDeck();
         $this->Aflegstapel->ShowAflegstapel();
         foreach ($this->Spelers as $speler) {
-            $speler->showhand();
+            $speler->showhand($this->beurt);
         }
         echo "</tafel>";
+    }
+
+    private function speelKaart($kaartid)
+    {
+        $speler = $this->Spelers[$this->beurt];
+        $kaart = $speler->GeefKaart($kaartid);
+        $bovensteKaart = end($this->Aflegstapel->Kaarten);
+
+        if (
+            $bovensteKaart !== false
+            && $kaart->getWaarde() != $bovensteKaart->getWaarde()
+            && $kaart->getTeken() != $bovensteKaart->getTeken()
+            && $kaart->getWaarde() != 'J'
+        ) {
+            throw new DomainException("Deze kaart mag niet worden gespeeld.");
+        }
+
+        $kaart = $speler->VerwijderVanHand($kaartid);
+        $this->Aflegstapel->PlaatsKaart($kaart);
+
+        if ($kaart->getWaarde() == '2') {
+            $this->VolgendeSpeler();
+            $this->kaartPakken();
+            $this->kaartPakken();
+            $this->VolgendeSpeler();
+        } else {
+            $this->VolgendeSpeler();
+        }
+    }
+
+    public function Klik($waarde)
+    {
+        if ($waarde == "pakken") {
+            $this->kaartPakken();
+            $this->VolgendeSpeler();
+        } else {
+            $this->speelKaart($waarde);
+        }
+    }
+
+    private function kaartPakken()
+    {
+        $kaart = $this->Deck->rapen();
+        $this->Spelers[$this->beurt]->ToevoegenAanHand($kaart);
     }
 }
 ?>
