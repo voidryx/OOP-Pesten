@@ -1,7 +1,7 @@
 <?php
 class hand {
 
-    private $Kaarten;
+    public $Kaarten;
     private $spelernr;
     public function __construct($spelernr) {
         $this->spelernr = $spelernr;
@@ -26,13 +26,13 @@ class hand {
     public function showhand($huidigeSpeler) {
         echo "<hand class='p" . $this->spelernr . "'>";
         foreach ($this->Kaarten as $key => $kaart) {
-            echo "<kaart onclick='window.location.href=`startspel.php?Kaart="
-                . $key
-                . "`;'>";
-
             if ($this->spelernr == $huidigeSpeler) {
+                echo "<kaart onclick='window.location.href=`startspel.php?Kaart="
+                    . $key
+                    . "`;'>";
                 $kaart->ShowKaart(true);
             } else {
+                echo "<kaart>";
                 $kaart->ShowKaart();
             }
 

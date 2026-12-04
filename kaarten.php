@@ -18,7 +18,13 @@ class kaart {
 
     public function ShowKaart($Zichtbaar = false) {
         if ($Zichtbaar) {
-            echo '<img src="img/' . $this->teken . $this->waarde . '.svg" alt="' . $this->waarde . ' van ' . $this->teken . '">';
+            $afbeelding = $this->teken . $this->waarde;
+            $naam = $this->waarde . ' van ' . $this->teken;
+            if ($this->waarde === 'X' && $this->teken === 'J') {
+                $afbeelding = 'XX';
+                $naam = 'Joker';
+            }
+            echo '<img src="img/' . $afbeelding . '.svg" alt="' . $naam . '">';
         } else {
             echo '<img src="img/blauw.svg" alt="Achterkant van een kaart">';
         }

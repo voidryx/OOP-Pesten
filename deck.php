@@ -17,6 +17,9 @@ class Deck {
                 $nr++;
             }
         }
+
+        $this->kaarten[$nr++] = new kaart('X', 'J');
+        $this->kaarten[$nr] = new kaart('X', 'J');
     }
     public function ShowDeck() {
         echo '<deck onclick="window.location.href=`startspel.php?Kaart=pakken`;">';
